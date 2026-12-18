@@ -1,0 +1,51 @@
+Product_ID,Product_Name,Category,Brand
+P001,LED TV 43 Inch,Electronics,Samsung
+P002,LED TV 55 Inch,Electronics,LG
+P003,Smartphone A1,Electronics,Vivo
+P004,Smartphone X2,Electronics,Samsung
+P005,Microwave Oven,Home Appliances,IFB
+P006,Washing Machine,Home Appliances,Bosch
+P007,Refrigerator 260L,Home Appliances,Whirlpool
+P008,Air Fryer,Home Appliances,Philips
+P009,Men Shirt,Fashion,Allen Solly
+P010,Women Kurti,Fashion,Biba
+P011,Jeans,Fashion,Levis
+P012,Saree,Fashion,Kalini
+P013,Smart Watch,Electronics,Boat
+P014,Bluetooth Speaker,Electronics,JBL
+P015,Laptop i5,Electronics,Dell
+P016,Laptop i7,Electronics,HP
+P017,Rice 5kg,Grocery,Tata
+P018,Sugar 2kg,Grocery,Madhur
+P019,Oil 1L,Grocery,Fortune
+P020,Atta 10kg,Grocery,Aashirvaad
+P021,Snacks Combo,Grocery,Haldiram
+P022,Kids Toy Car,Toys,Funskool
+P023,Doll Set,Toys,Barbie
+P024,Board Game,Toys,Hasbro
+P025,Soft Toy,Toys,Hamleys
+P026,Puzzle Game,Toys,Frank
+P027,Sofa Set,Furniture,Godrej
+P028,Dining Table,Furniture,Nilkamal
+P029,Office Chair,Furniture,Featherlite
+P030,Bed Queen Size,Furniture,Wakefit
+P031,Wardrobe,Furniture,Durian
+P032,Wall Clock,Home Decor,Ajanta
+P033,Table Lamp,Home Decor,Philips
+P034,Bedsheet,Home Decor,Bombay Dyeing
+P035,Cushion Cover,Home Decor,DDecor
+P036,Ladies Handbag,Fashion,Caprese
+P037,Footwear Men,Fashion,Bata
+P038,Footwear Women,Fashion,Metro
+P039,Earphones,Electronics,Realme
+P040,Power Bank,Electronics,Mi
+P041,Mixer Grinder,Home Appliances,Preethi
+P042,Toaster,Home Appliances,Bajaj
+P043,Water Purifier,Home Appliances,Kent
+P044,Iron Box,Home Appliances,Usha
+P045,Air Conditioner,Home Appliances,Voltas
+P046,Geyser,Home Appliances,Havells
+P047,Vacuum Cleaner,Home Appliances,Eureka
+P048,Ceiling Fan,Home Appliances,Crompton
+P049,Induction Stove,Home Appliances,Prestige
+P050,Coffee Maker,Home Appliances,Morphy

@@ -1,0 +1,24 @@
+Order_ID,Order_Date,Year,Product_ID,Product_Name,Category,Quantity,Unit_Price,Cost_Price,Store_City,Channel,Total_Cost,Net_Sales,*11Profit,Profit% ,*12 Loss,*17 Profit Margin,*18 Unique,*19 Negative Profit,*20 Cost Per Unit,"*30High Qty, Low Revenue",*43,*47 Day Name,Weekday  /Weekend,*49 Cumulative Sale
+DS001,10/10/2024,2024,P001,LED TV 43 Inch,Electronics,2,35000,30000,Mumbai,Offline,60000,70000,10000,16.66666667,Profit,Good Profit,10000-2,Profit,30000,No,Second Half,Thursday,Weekdays,70000
+DS002,11/10/2024,2024,P005,Microwave Oven,Home Appliances,1,18000,15000,Pune,Online,15000,18000,3000,20,Profit,Good Profit,3000-3,Profit,15000,Yes,Second Half,Sunday,Weekend,88000
+DS003,11/10/2024,2024,P010,Women Kurti,Fashion,5,2500,1800,Nagpur,Offline,9000,12500,3500,38.88888889,Profit,Good Profit,3500-4,Profit,1800,No,Second Half,Sunday,Weekend,100500
+DS004,12/10/2024,2024,P015,Laptop i5,Electronics,1,55000,50000,Delhi,Online,50000,55000,5000,10,Profit,Good Profit,5000-5,Profit,50000,Yes,Second Half,Tuesday,Weekdays,155500
+DS005,12/10/2024,2024,P020,Atta 10kg,Grocery,10,1200,900,Mumbai,Offline,9000,12000,3000,33.33333333,Profit,Good Profit,3000-6,Profit,900,No,Second Half,Tuesday,Weekdays,167500
+DS006,10/13/2024,2024,P025,Soft Toy,Toys,4,1500,1100,Pune,Online,4400,6000,1600,36.36363636,Profit,Good Profit,1600-7,Profit,1100,No,Second Half,Sunday,Weekend,173500
+DS007,10/13/2024,2024,P030,Bed Queen Size,Furniture,1,42000,38000,Bangalore,Offline,38000,42000,4000,10.52631579,Profit,Good Profit,4000-8,Profit,38000,Yes,Second Half,Sunday,Weekend,215500
+DS008,10/14/2024,2024,P035,Cushion Cover,Fashion,6,1800,1300,Hyderabad,Online,7800,10800,3000,38.46153846,Profit,Good Profit,3000-9,Profit,1300,No,Second Half,Monday,Weekdays,226300
+DS009,10/14/2024,2024,P040,Power Bank,Electronics,3,22000,19000,Chennai,Offline,57000,66000,9000,15.78947368,Profit,Good Profit,9000-10,Profit,19000,No,Second Half,Monday,Weekdays,292300
+DS010,10/15/2024,2024,P045,Air Conditioner,Home Appliances,2,26000,23000,Mumbai,Online,46000,52000,6000,13.04347826,Profit,Good Profit,6000-11,Profit,23000,No,Second Half,Tuesday,Weekdays,344300
+DS011,10/10/2025,2025,P002,LED TV 55 Inch,Electronics,1,40000,35000,Pune,Online,35000,40000,5000,14.28571429,Profit,Good Profit,5000-12,Profit,35000,Yes,Second Half,Friday,Weekdays,384300
+DS012,11/10/2025,2025,P006,Washing Machine,Home Appliances,2,21000,18000,Nagpur,Offline,36000,42000,6000,16.66666667,Profit,Good Profit,6000-13,Profit,18000,No,Second Half,Monday,Weekdays,426300
+DS013,11/10/2025,2025,P011,Jeans,Fashion,7,2200,1600,Mumbai,Online,11200,15400,4200,37.5,Profit,Good Profit,4200-14,Profit,1600,No,Second Half,Monday,Weekdays,441700
+DS014,12/10/2025,2025,P016,Laptop i7,Electronics,2,60000,54000,Delhi,Offline,108000,120000,12000,11.11111111,Profit,Good Profit,12000-15,Profit,54000,No,Second Half,Wednesday,Weekdays,561700
+DS015,12/10/2025,2025,P021,Snacks Combo,Grocery,12,1400,1100,Pune,Online,13200,16800,3600,27.27272727,Profit,Good Profit,3600-16,Profit,1100,No,Second Half,Wednesday,Weekdays,578500
+DS016,10/13/2025,2025,P026,Puzzle Game,Toys,5,1700,1300,Bangalore,Offline,6500,8500,2000,30.76923077,Profit,Good Profit,2000-17,Profit,1300,No,Second Half,Monday,Weekdays,587000
+DS017,10/13/2025,2025,P031,Wardrobe,Furniture,1,48000,43000,Hyderabad,Online,43000,48000,5000,11.62790698,Profit,Good Profit,5000-18,Profit,43000,Yes,Second Half,Monday,Weekdays,635000
+DS018,10/14/2025,2025,P036,Ladies Handbag,Fashion,8,2000,1500,Chennai,Offline,12000,16000,4000,33.33333333,Profit,Good Profit,4000-19,Profit,1500,No,Second Half,Tuesday,Weekdays,651000
+DS019,10/14/2025,2025,P041,Mixer Grinder,Electronics,4,25000,22000,Mumbai,Online,88000,100000,12000,13.63636364,Profit,Good Profit,12000-20,Profit,22000,No,Second Half,Tuesday,Weekdays,751000
+DS020,10/15/2025,2025,P046,Geyser,Home Appliances,3,28000,25000,Pune,Offline,75000,84000,9000,12,Profit,Good Profit,9000-21,Profit,25000,No,Second Half,Wednesday,Weekdays,835000
+,,,,,,,80,,,,,120000,,,,,,,,,,,,
+,,,,,,,,,,,,41750,,,,,,,,,,110900,,
+,,,,,,,,,,,,32121.8695,,,,,,,,,,,,
